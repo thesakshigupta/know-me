@@ -26,7 +26,7 @@ export const projects = [
         title: "React Dashboard",
         description: "A modern web application with reusable UI components, responsive layouts, and clean design architecture.",
         technologies: ["React.js", "JavaScript", "Tailwind CSS"],
-        github: "https://github.com/thesakshigupta",
+        github: "https://github.com/thesakshigupta/react-dashboard",
         liveDemo: "#",
         image: "/project-1.jpg",
         featured: true
@@ -46,7 +46,7 @@ export const projects = [
         title: "Portfolio Website",
         description: "Modern, responsive portfolio with 3D elements, smooth animations, and glassmorphism design.",
         technologies: ["Next.js", "React", "Framer Motion"],
-        github: "https://github.com/thesakshigupta",
+        github: "https://github.com/thesakshigupta/know-me",
         liveDemo: "#",
         image: "/project-3.jpg",
         featured: false
